@@ -1,0 +1,15 @@
+C:\Users\balaz\source\repos\NASACLI 1\NASACLI 1\bin\Debug\net8.0\NASACLI 1.exe
+C:\Users\balaz\source\repos\NASACLI 1\NASACLI 1\bin\Debug\net8.0\NASAmissions.txt
+C:\Users\balaz\source\repos\NASACLI 1\NASACLI 1\bin\Debug\net8.0\NASACLI 1.deps.json
+C:\Users\balaz\source\repos\NASACLI 1\NASACLI 1\bin\Debug\net8.0\NASACLI 1.runtimeconfig.json
+C:\Users\balaz\source\repos\NASACLI 1\NASACLI 1\bin\Debug\net8.0\NASACLI 1.dll
+C:\Users\balaz\source\repos\NASACLI 1\NASACLI 1\bin\Debug\net8.0\NASACLI 1.pdb
+C:\Users\balaz\source\repos\NASACLI 1\NASACLI 1\obj\Debug\net8.0\NASACLI 1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\balaz\source\repos\NASACLI 1\NASACLI 1\obj\Debug\net8.0\NASACLI 1.AssemblyInfoInputs.cache
+C:\Users\balaz\source\repos\NASACLI 1\NASACLI 1\obj\Debug\net8.0\NASACLI 1.AssemblyInfo.cs
+C:\Users\balaz\source\repos\NASACLI 1\NASACLI 1\obj\Debug\net8.0\NASACLI 1.csproj.CoreCompileInputs.cache
+C:\Users\balaz\source\repos\NASACLI 1\NASACLI 1\obj\Debug\net8.0\NASACLI 1.dll
+C:\Users\balaz\source\repos\NASACLI 1\NASACLI 1\obj\Debug\net8.0\refint\NASACLI 1.dll
+C:\Users\balaz\source\repos\NASACLI 1\NASACLI 1\obj\Debug\net8.0\NASACLI 1.pdb
+C:\Users\balaz\source\repos\NASACLI 1\NASACLI 1\obj\Debug\net8.0\NASACLI 1.genruntimeconfig.cache
+C:\Users\balaz\source\repos\NASACLI 1\NASACLI 1\obj\Debug\net8.0\ref\NASACLI 1.dll
